@@ -1,0 +1,14 @@
+
+{
+  "name": "video-to-audio-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp video processing bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "pino": "latest"
+  }
+}
