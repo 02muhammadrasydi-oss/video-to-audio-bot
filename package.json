@@ -1,0 +1,15 @@
+{
+  "name": "video-to-audio-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "github:poison/Baileys#fix/pairing-code-regression-upstream",
+    "express": "4.21.2",
+    "pino": "9.6.0",
+    "ffmpeg-static": "5.2.0"
+  }
+}
